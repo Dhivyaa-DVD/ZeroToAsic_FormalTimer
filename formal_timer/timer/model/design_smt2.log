@@ -1,0 +1,66 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.55 (git sha1 60f126cd0, g++ 13.3.0-6ubuntu2~24.04 -fPIC -O3)
+
+-- Executing script file `design_smt2.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `timer'. Setting top module to timer.
+
+2.1. Analyzing design hierarchy..
+Top module:  \timer
+
+2.2. Analyzing design hierarchy..
+Top module:  \timer
+Removed 0 unused modules.
+Module timer directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+5. Printing statistics.
+
+=== timer ===
+
+   Number of wires:                 39
+   Number of wire bits:            190
+   Number of public wires:          16
+   Number of public wire bits:      76
+   Number of ports:                  5
+   Number of port bits:             20
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 40
+     $anyinit                        6
+     $assert                         3
+     $assume                         3
+     $eq                             2
+     $ff                             7
+     $gt                             2
+     $initstate                      1
+     $logic_and                      2
+     $logic_not                      2
+     $mux                            8
+     $not                            1
+     $reduce_bool                    1
+     $sub                            2
+
+6. Executing SMT2 backend.
+
+6.1. Executing BMUXMAP pass.
+
+6.2. Executing DEMUXMAP pass.
+Creating SMT-LIBv2 representation of module timer.
+
+End of script. Logfile hash: 6579724c15, CPU: user 0.03s system 0.02s, MEM: 33.12 MB peak
+Yosys 0.55 (git sha1 60f126cd0, g++ 13.3.0-6ubuntu2~24.04 -fPIC -O3)
+Time spent: 55% 2x write_smt2 (0 sec), 27% 2x read_rtlil (0 sec), ...
